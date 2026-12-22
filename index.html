@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIALLO FAMILY ENTREPRISE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f7f7;color:#222}
+header{background:#087b36;color:white;text-align:center;padding:28px 12px}
+header h1{font-size:27px;margin:0}
+header p{margin-bottom:0}
+nav{background:#e6bd16;padding:13px;text-align:center}
+nav a{color:#222;text-decoration:none;font-weight:bold;margin:10px}
+main{max-width:850px;margin:auto;padding:20px}
+.hero{background:white;padding:25px;border-radius:12px;text-align:center}
+.hero h2{color:#087b36}
+.products{display:grid;gap:15px;margin-top:20px}
+.product{background:white;padding:22px;border-radius:12px;text-align:center;border:1px solid #ddd}
+.price{font-size:25px;font-weight:bold;color:#087b36}
+.order{display:inline-block;background:#087b36;color:white;padding:13px 20px;border-radius:8px;text-decoration:none;font-weight:bold}
+.contact{background:#fff;padding:22px;margin-top:25px;border-radius:12px}
+.contact a{color:#087b36}
+footer{background:#b82020;color:white;text-align:center;padding:20px;margin-top:25px}
+@media(min-width:600px){.products{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>DIALLO FAMILY ENTREPRISE</h1>
+<p>Bienvenue dans notre boutique en ligne !</p>
+</header>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#produits">Nos prix</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+<section class="hero" id="accueil">
+<h2>Bienvenue chez nous !</h2>
+<p>Découvrez nos offres et passez votre commande directement sur WhatsApp.</p>
+<a class="order" href="#produits">Découvrir nos offres</a>
+</section>
+
+<section id="produits">
+<h2 style="text-align:center">Nos formats et tarifs</h2>
+<div class="products">
+
+<div class="product">
+<h3>Petit format</h3>
+<p class="price">3 500 F CFA</p>
+<a class="order" href="https://wa.me/221778082448?text=Bonjour%2C%20je%20souhaite%20commander%20le%20petit%20format.">Commander</a>
+</div>
+
+<div class="product">
+<h3>Format moyen</h3>
+<p class="price">4 000 F CFA</p>
+<a class="order" href="https://wa.me/221778082448?text=Bonjour%2C%20je%20souhaite%20commander%20le%20format%20moyen.">Commander</a>
+</div>
+
+<div class="product">
+<h3>Grand format</h3>
+<p class="price">4 500 F CFA</p>
+<a class="order" href="https://wa.me/221778082448?text=Bonjour%2C%20je%20souhaite%20commander%20le%20grand%20format.">Commander</a>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contactez-nous</h2>
+<p>📍 Peyrissac, Ziguinchor, Sénégal</p>
+<p>📞 778 082 448</p>
+<p>📞 770 728 795</p>
+<p>📞 777 499 829</p>
+<p>Nous sommes disponibles pour recevoir vos commandes.</p>
+<a class="order" href="https://wa.me/221778082448">Nous écrire sur WhatsApp</a>
+</section>
+</main>
+
+<footer>
+<p>© 2026 DIALLO FAMILY ENTREPRISE</p>
+<p>Merci pour votre confiance !</p>
+</footer>
+
+</body>
+</html>
